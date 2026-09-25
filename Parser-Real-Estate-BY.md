@@ -12,6 +12,7 @@
 * KUFAR | https://re.kufar.by/l/belarus/snyat/kommercheskaya/magaziny?cur=BYR
 * GOHOME | https://gohome.by/commerce/rent/search/{offset}?search%5Btype%5D=7&search%5Bmap_latitude%5D=&search%5Bmap_longitude%5D=&search%5Bmap_zoom%5D=0&search%5Bregion%5D=0&search%5Barea%5D=0&search%5Bcom_type%5D=3&search%5Bcom_sq_from%5D=50&search%5Bcom_sq_to%5D=300&search%5Bcurrency_id%5D=0&search%5Bcost_from%5D=&search%5Bcost_to%5D=&search%5Bsort_field%5D=date_last_up_desc
 * GOHOME | https://gohome.by/commerce/rent/search/{offset}?search%5Btype%5D=7&search%5Bmap_latitude%5D=&search%5Bmap_longitude%5D=&search%5Bmap_zoom%5D=0&search%5Bregion%5D=0&search%5Barea%5D=0&search%5Bcom_type%5D=15&search%5Bcom_sq_from%5D=50&search%5Bcom_sq_to%5D=300&search%5Bcurrency_id%5D=0&search%5Bcost_from%5D=&search%5Bcost_to%5D=&search%5Bsort_field%5D=date_last_up_desc
+* FLAGMA | https://flagma.by/products/arenda-kommercheskoy-nedvizhimosti/
 ```
 ## **3. Функциональные требования**
 1. WEB-приложение:
@@ -36,6 +37,7 @@
    * Поиск объектов согласно ПРОМТА
    * Вывод информации раз в сутки - 16.00
    * Выводит только новые объекты, которые ранее не скидывались пользователю. При этом, если цена снизилась, то такой объект выводится с пометкой "Цена снижена"
+   * Парсил новостные сайты, например officelife.by, belretail.by, на предмет статей по открытию новых Торговых Центров на основании ключевых слов: ТРЦБ ТЦ, открытие, планируется запуск, стройка **(УЧЕСТЬ В ПРОМТ, СЕЙЧАС ЭТОГО НЕТ)**
    * Каждое уведомление должность содержать:
       - Заголовок: Наименование статьи
       - Параметры: Площадь, расчетная цена за 1м2
